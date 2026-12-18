@@ -1,6 +1,4 @@
-# Everflows-autospares
-
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -34,7 +32,7 @@
 :root{
   --green:#0bb043;--green-d:#08762c;--green-l:#e9f8ee;--bright:#2ee566;
   --red:#e01f27;--ink:#06140b;--ink-2:#0d2214;--text:#1a2a1f;--muted:#5f6f64;
-  --paper:#f5f8f5;--white:#fff;--line:#e2e9e3;--max:1180px;--r:10px;
+  --paper:#f5f8f5;--white:#fff;--line:#e2e9e3;--max:100%;--r:10px;
   --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
   --body:Inter,"Segoe UI",Roboto,Arial,sans-serif;
 }
@@ -44,7 +42,7 @@ body{margin:0;background:var(--white);color:var(--text);font-family:var(--body);
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--bright);outline-offset:3px;border-radius:4px}
-.wrap{width:min(var(--max),92%);margin-inline:auto}
+.wrap{width:min(var(--max),96%);margin-inline:auto}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:100}
 .skip:focus{left:8px}
 
