@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -42,7 +42,7 @@ body{margin:0;background:var(--white);color:var(--text);font-family:var(--body);
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--bright);outline-offset:3px;border-radius:4px}
-.wrap{width:min(var(--max),96%);margin-inline:auto}
+.wrap{width:100%;max-width:none;margin-inline:auto;padding-inline:clamp(16px,2vw,40px)}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:100}
 .skip:focus{left:8px}
 
